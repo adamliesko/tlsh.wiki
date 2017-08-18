@@ -1,4 +1,4 @@
-TLSH's API provides options to compute a diff between two files, but also to get hash of a file or an bytes based input.
+TLSH's API offers two different approaches for use. First, there is the option to use the static class functions options to compute a diff between two files, but also to get a hash of a file or a bytes based input. 
 
 _Computing a diff between two files._
 ```ruby
@@ -19,3 +19,5 @@ _Getting a hash of bytes._
 > Tlsh.hash_bytes([11,4,...2])
  => #<Tlsh::TlshInstance:0x007fddf7cf7f60 @checksum=77, @l_value=13, @q1_ratio=1, @q2_ratio=2, @q_ratio=18, @code=[113, 234, 243, 233, 185, 240, 180, 207, 123, 159, 195, 238, 7, 74, 14, 114, 59, 50, 55, 62, 226, 73, 19, 139, 133, 104, 235, 187, 195, 173, 42, 122]>
 ```
+
+Second options involve the exposure of `TlshInstance`, which can be compared against other instances to compute a diff.
