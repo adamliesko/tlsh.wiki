@@ -1,2 +1,1 @@
-# TLSH
-Welcome to the tlsh wiki!
+## [TLSH paper](https://github.com/trendmicro/tlsh/blob/master/TLSH_CTC_final.pdf)
