@@ -1,1 +1,1 @@
-## [TLSH paper](https://github.com/trendmicro/tlsh/blob/master/TLSH_CTC_final.pdf)
+[TLSH paper](https://github.com/trendmicro/tlsh/blob/master/TLSH_CTC_final.pdf)
