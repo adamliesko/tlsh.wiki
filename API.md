@@ -25,8 +25,8 @@ _Getting a hash of bytes._
 The second option involves the exposure of `TlshInstance`, which can be compared against other instances to compute a diff.
 
 ```ruby
->   me = Tlsh::TlshInstance.new(checksum: 232, l_value: 13, q1_ratio: 2, q2_ratio: 2, q_ratio: 34, body: [2, 252, 48, 128, 35, 3, 160, 2, 176, 59, 51, 48, 15, 195, 10, 130, 248, 48, 8, 194, 250, 0, 10, 0, 128, 184, 186, 14, 2, 204, 160, 195])
->   other = Tlsh::TlshInstance.new(checksum: 23, l_value: 2, q1_ratio: 2, q2_ratio: 2, q_ratio: 34, body: [1, 251, 48, 128, 35, 3, 160, 2, 176, 59, 51, 48, 15, 195, 10, 130, 248, 48, 8, 194, 250, 0, 10, 0, 128, 184, 186, 14, 2, 204, 160, 195])
+> me = Tlsh::TlshInstance.new(checksum: 232, l_value: 13, q1_ratio: 2, q2_ratio: 2, q_ratio: 34, body: [2, 252, 48, 128, 35, 3, 160, 2, 176, 59, 51, 48, 15, 195, 10, 130, 248, 48, 8, 194, 250, 0, 10, 0, 128, 184, 186, 14, 2, 204, 160, 195])
+> other = Tlsh::TlshInstance.new(checksum: 23, l_value: 2, q1_ratio: 2, q2_ratio: 2, q_ratio: 34, body: [1, 251, 48, 128, 35, 3, 160, 2, 176, 59, 51, 48, 15, 195, 10, 130, 248, 48, 8, 194, 250, 0, 10, 0, 128, 184, 186, 14, 2, 204, 160, 195])
 > me.diff(other)
  => 141
 ```
